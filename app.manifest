@@ -1,0 +1,61 @@
+{
+    "dependencies": null,
+    "incompatibleApps": null,
+    "info": {
+        "author": [
+            {
+                "company": null,
+                "email": "ali.zemour@gmail.com",
+                "name": "Ali Zemour"
+            }
+        ],
+        "classification": {
+            "categories": [
+                "IT Operations",
+                "Security, Fraud & Compliance"
+            ],
+            "developmentStatus": "Production/Stable",
+            "intendedAudience": "IT Professionals"
+        },
+        "commonInformationModels": {
+            "Alerts": ">=4.0.0",
+            "Inventory": ">=4.0.0"
+        },
+        "description": "Collects Juniper Apstra intent-based networking anomalies (BGP, cabling, config deviation, route, interface, LLDP, probes...) for every blueprint through the Apstra REST API, as raised / changed / cleared events with per-blueprint summaries, plus the blueprint and managed device (systems) inventory, with CIM Alerts mapping. Session token authentication, proxy support, password stored encrypted.",
+        "id": {
+            "group": null,
+            "name": "TA-juniper_apstra_for_splunk",
+            "version": "1.2.0"
+        },
+        "license": {
+            "name": "Apache License 2.0",
+            "text": "LICENSES/LICENSE.txt",
+            "uri": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "privacyPolicy": {
+            "name": null,
+            "text": null,
+            "uri": null
+        },
+        "releaseDate": null,
+        "releaseNotes": {
+            "name": "README",
+            "text": "README.txt",
+            "uri": null
+        },
+        "title": "Juniper Apstra Add-on for Splunk"
+    },
+    "inputGroups": null,
+    "platformRequirements": null,
+    "schemaVersion": "2.0.0",
+    "supportedDeployments": [
+        "_standalone",
+        "_distributed",
+        "_search_head_clustering"
+    ],
+    "targetWorkloads": [
+        "_search_heads",
+        "_forwarders"
+    ],
+    "tasks": null
+}
